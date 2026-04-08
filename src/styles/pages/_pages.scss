@@ -1,0 +1,457 @@
+.page-stack {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.page-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.page-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: 1.25rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.page-header__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
+  gap: 1.25rem;
+  padding: 1.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: calc(var(--radius-lg) + 6px);
+  background:
+    linear-gradient(135deg, rgba(255, 143, 92, 0.08), transparent 50%),
+    linear-gradient(225deg, rgba(92, 215, 200, 0.08), transparent 45%),
+    rgba(18, 26, 39, 0.85);
+  box-shadow: var(--shadow-soft);
+}
+
+.hero h2 {
+  margin: 0.3rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw, 3.2rem);
+  line-height: 1.02;
+}
+
+.hero__actions,
+.inline-list {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.inline-list--wrap {
+  flex-wrap: wrap;
+}
+
+.hero__actions {
+  margin-top: 1rem;
+}
+
+.hero__metrics,
+.stat-grid,
+.category-grid,
+.form-grid,
+.list-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.metric-card,
+.stat-card,
+.plan-card,
+.category-card,
+.list-item,
+.message-card,
+.download-card,
+.account-switcher {
+  padding: 1.1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-strong);
+}
+
+.metric-card strong,
+.stat-card span {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+}
+
+.metric-card span,
+.stat-card strong {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+}
+
+.stat-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.category-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.category-card__head,
+.thread-row,
+.split-list,
+.message-card__head,
+.profile-summary {
+  display: flex;
+  gap: 1rem;
+}
+
+.split-list {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-card__accent {
+  width: 12px;
+  border-radius: 999px;
+}
+
+.thread-list,
+.feature-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.thread-row {
+  justify-content: space-between;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.thread-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.thread-row__meta,
+.notification-row__meta,
+.download-card__meta {
+  display: grid;
+  gap: 0.35rem;
+  justify-items: end;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.category-card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.plan-card strong {
+  display: block;
+  margin: 0.3rem 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 2rem;
+}
+
+.feature-list li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.45rem;
+}
+
+.feature-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr);
+  gap: 1.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form-error {
+  color: var(--color-danger);
+}
+
+.account-switcher {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.notification-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.notification-row:last-child {
+  border-bottom: 0;
+}
+
+.profile-summary {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.user-avatar {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  color: #09111c;
+  font-weight: 800;
+}
+
+.forum-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.5fr) minmax(280px, 0.9fr);
+  gap: 1.25rem;
+}
+
+.category-nav,
+.category-nav__children {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.category-nav__children {
+  margin-left: 1rem;
+  padding-left: 0.85rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.category-nav__button,
+.conversation-list__item,
+.dropdown-item {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.02);
+  color: inherit;
+  cursor: pointer;
+}
+
+.category-nav__button {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.8rem 0.95rem;
+}
+
+.category-nav__button--active {
+  border-color: var(--color-border);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.composer-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.composer-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.composer-grid--compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.thread-feed {
+  display: grid;
+  gap: 1rem;
+}
+
+.thread-feed__item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.thread-feed__main h3 {
+  margin: 0.55rem 0 0.45rem;
+}
+
+.thread-feed__meta {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 130px;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  justify-items: end;
+}
+
+.premium-teaser {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1.1rem;
+  border: 1px solid rgba(255, 215, 110, 0.28);
+  border-radius: var(--radius-md);
+  background: rgba(245, 215, 110, 0.08);
+}
+
+.post-tree {
+  display: grid;
+  gap: 1rem;
+}
+
+.post-card {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.post-card__header,
+.post-card__author {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.post-card__author {
+  justify-content: flex-start;
+}
+
+.conversation-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.5fr);
+  gap: 1rem;
+  min-height: 520px;
+}
+
+.conversation-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.conversation-list__item {
+  padding: 0.95rem;
+  text-align: left;
+}
+
+.conversation-list__item--active {
+  border-color: var(--color-border);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.conversation-panel {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1rem;
+}
+
+.conversation-panel__header,
+.conversation-panel__messages {
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.conversation-panel__messages {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.bubble {
+  display: grid;
+  gap: 0.55rem;
+  max-width: min(100%, 720px);
+  padding: 0.95rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.bubble--own {
+  margin-left: auto;
+  background: rgba(92, 215, 200, 0.12);
+}
+
+.bubble__head {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+@media (max-width: 1080px) {
+  .page-grid--three,
+  .two-column,
+  .hero,
+  .login-layout,
+  .stat-grid,
+  .forum-layout,
+  .conversation-layout,
+  .composer-grid--compact {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header,
+  .split-list,
+  .notification-row,
+  .thread-row,
+  .category-card__footer,
+  .thread-feed__item,
+  .post-card__header,
+  .post-card__author {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .thread-row__meta,
+  .notification-row__meta,
+  .download-card__meta,
+  .thread-feed__meta {
+    justify-items: start;
+  }
+}

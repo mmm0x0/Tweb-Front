@@ -1,0 +1,15 @@
+export const routes = {
+  home: '/',
+  forum: '/forum',
+  forumThread: (slug: string) => `/forum/threads/${slug}`,
+  pricing: '/pricing',
+  premium: '/premium',
+  loader: '/loader',
+  messages: '/messages',
+  notifications: '/notifications',
+  profile: '/profile',
+  moderation: '/moderation',
+  admin: '/admin',
+  login: '/login',
+  accessDenied: '/access-denied',
+} as const
